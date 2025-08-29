@@ -1,0 +1,36 @@
+﻿  MyForm.cpp
+D:\Semester 4\OS\My project\GUI\Header.h(544,16): warning C4129: 'A': unrecognized character escape sequence
+D:\Semester 4\OS\My project\GUI\MyForm2.h(20,10): error C2143: syntax error: missing ';' before '^'
+D:\Semester 4\OS\My project\GUI\MyForm2.h(20,10): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+D:\Semester 4\OS\My project\GUI\MyForm2.h(20,17): error C2238: unexpected token(s) preceding ';'
+D:\Semester 4\OS\My project\GUI\MyForm2.h(30,11): error C2061: syntax error: identifier 'MyForm1'
+D:\Semester 4\OS\My project\GUI\MyForm2.h(30,10): error C2535: 'GUI::MyForm2::MyForm2(void)': member function already defined or declared
+D:\Semester 4\OS\My project\GUI\MyForm2.h(21): message : see declaration of 'GUI::MyForm2::MyForm2'
+D:\Semester 4\OS\My project\GUI\MyForm2.h(33,4): error C2065: 'myobj': undeclared identifier
+D:\Semester 4\OS\My project\GUI\MyForm1.h(158,32): error C3673: 'GUI::MyForm2': class does not have a copy-constructor
+D:\Semester 4\OS\My project\GUI\MyForm1.h(171,31): error C3673: 'GUI::MyForm2': class does not have a copy-constructor
+D:\Semester 4\OS\My project\GUI\MyForm.cpp(7,1): warning C4829: Possibly incorrect parameters to function main. Consider 'int main(Platform::Array<Platform::String^>^ argv)'
+  MyForm1.cpp
+D:\Semester 4\OS\My project\GUI\Header.h(544,16): warning C4129: 'A': unrecognized character escape sequence
+D:\Semester 4\OS\My project\GUI\MyForm2.h(20,10): error C2143: syntax error: missing ';' before '^'
+D:\Semester 4\OS\My project\GUI\MyForm2.h(20,10): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+D:\Semester 4\OS\My project\GUI\MyForm2.h(20,17): error C2238: unexpected token(s) preceding ';'
+D:\Semester 4\OS\My project\GUI\MyForm2.h(30,11): error C2061: syntax error: identifier 'MyForm1'
+D:\Semester 4\OS\My project\GUI\MyForm2.h(30,10): error C2535: 'GUI::MyForm2::MyForm2(void)': member function already defined or declared
+D:\Semester 4\OS\My project\GUI\MyForm2.h(21): message : see declaration of 'GUI::MyForm2::MyForm2'
+D:\Semester 4\OS\My project\GUI\MyForm2.h(33,4): error C2065: 'myobj': undeclared identifier
+D:\Semester 4\OS\My project\GUI\MyForm1.h(158,32): error C3673: 'GUI::MyForm2': class does not have a copy-constructor
+D:\Semester 4\OS\My project\GUI\MyForm1.h(171,31): error C3673: 'GUI::MyForm2': class does not have a copy-constructor
+  MyForm2.cpp
+D:\Semester 4\OS\My project\GUI\Header.h(544,16): warning C4129: 'A': unrecognized character escape sequence
+D:\Semester 4\OS\My project\GUI\MyForm1.h(158,4): error C2065: 'MyForm2': undeclared identifier
+D:\Semester 4\OS\My project\GUI\MyForm1.h(158,13): error C2065: 'obj': undeclared identifier
+D:\Semester 4\OS\My project\GUI\MyForm1.h(158,25): error C2061: syntax error: identifier 'MyForm2'
+D:\Semester 4\OS\My project\GUI\MyForm1.h(161,4): error C2065: 'obj': undeclared identifier
+D:\Semester 4\OS\My project\GUI\MyForm1.h(162,4): error C2065: 'obj': undeclared identifier
+D:\Semester 4\OS\My project\GUI\MyForm1.h(171,3): error C2065: 'MyForm2': undeclared identifier
+D:\Semester 4\OS\My project\GUI\MyForm1.h(171,12): error C2065: 'obj': undeclared identifier
+D:\Semester 4\OS\My project\GUI\MyForm1.h(171,24): error C2061: syntax error: identifier 'MyForm2'
+D:\Semester 4\OS\My project\GUI\MyForm1.h(174,3): error C2065: 'obj': undeclared identifier
+D:\Semester 4\OS\My project\GUI\MyForm1.h(175,3): error C2065: 'obj': undeclared identifier
+  Generating Code...

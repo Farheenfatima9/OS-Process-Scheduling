@@ -1,0 +1,8 @@
+D:\Semester 4\OS\My project\GUI\Debug\GUI.vcxproj.AssemblyReference.cache
+D:\Semester 4\OS\My project\GUI\Debug\GUI.MyForm.resources
+D:\Semester 4\OS\My project\GUI\Debug\GUI.MyForm1.resources
+D:\Semester 4\OS\My project\GUI\Debug\GUI.vcxproj.GenerateResource.cache
+D:\Semester 4\OS\My project\GUI\Debug\GUI.exe
+D:\Semester 4\OS\My project\GUI\Debug\GUI.MyForm2.resources
+D:\Semester 4\OS\My project\GUI\Debug\GUI.MyForm3.resources
+D:\Semester 4\OS\My project\GUI\Debug\GUI.MyForm4.resources
